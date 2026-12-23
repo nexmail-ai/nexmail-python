@@ -8,5 +8,8 @@
       "skip_validation": true
     }
   },
-  "invokedBy": "manual"
+  "originGitCommit": "2a8b1196df9dcc8ff9bfa4cc5b7a5c8c70fbc3e2",
+  "originGitCommitIsDirty": false,
+  "invokedBy": "ci",
+  "ciProvider": "github"
 }
