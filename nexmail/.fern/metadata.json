@@ -1,0 +1,12 @@
+{
+  "cliVersion": "5.252.5",
+  "generatorName": "fernapi/fern-python-sdk",
+  "generatorVersion": "5.43.3",
+  "generatorConfig": {
+    "client_class_name": "Nexmail",
+    "pydantic_config": {
+      "skip_validation": true
+    }
+  },
+  "invokedBy": "manual"
+}
